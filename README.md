@@ -20,7 +20,7 @@ The code is here. The thinking is at **[tedtanner.org](https://www.tedtanner.org
 
 ### SnakeBytes
 
-Short, working Python on one idea at a time.
+Short, working Python on one idea at a time. Every one of them, in order and runnable, lives in **[tedtanne/snakebytes](https://github.com/tedtanne/snakebytes)**.
 
 <!-- snakebytes:start -->
 - [SnakeByte\[23\]: Maynard-Cross Learning (MCL): Hive Minds as a Single RL Agent](https://www.tedtanner.org/snakebyte23-maynard-cross-learning-mcl-hive-minds-as-a-single-rl-agent/) <sub>September 2026</sub>
